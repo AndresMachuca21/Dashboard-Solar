@@ -1,5 +1,4 @@
-## Custom comment;;;;
-
+# Custom comment;;;;
 Asset ID;Starts dd/mm/YYYY HH:MM;Ends dd/mm/YYYY HH:MM;Time zone;Power MW
 Sunnorte;28/11/2026 0:00;28/11/2026 1:00;America/Bogota;0
 Sunnorte;28/11/2026 1:00;28/11/2026 2:00;America/Bogota;0
@@ -38,4 +37,10 @@ Sunnorte;29/11/2026 9:00;29/11/2026 10:00;America/Bogota;26.4
 Sunnorte;29/11/2026 10:00;29/11/2026 11:00;America/Bogota;30.47
 Sunnorte;29/11/2026 11:00;29/11/2026 12:00;America/Bogota;30.23
 Sunnorte;29/11/2026 12:00;29/11/2026 13:00;America/Bogota;16.05
-Sunnorte;29/11/2026 13:00;29/11/2026 14:00;America/Bogota;2.67
+Sunnorte;29/11/2026 13:00;29/11/2026 14:00;America/Bogota;9.61
+Sunnorte;29/11/2026 14:00;29/11/2026 15:00;America/Bogota;14.37
+Sunnorte;29/11/2026 15:00;29/11/2026 16:00;America/Bogota;6.56
+Sunnorte;29/11/2026 16:00;29/11/2026 17:00;America/Bogota;3.21
+Sunnorte;29/11/2026 17:00;29/11/2026 18:00;America/Bogota;0.06
+Sunnorte;29/11/2026 18:00;29/11/2026 19:00;America/Bogota;0
+Sunnorte;29/11/2026 19:00;29/11/2026 20:00;America/Bogota;0
