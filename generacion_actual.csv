@@ -1,30 +1,5 @@
-## Custom comment;;;;
-
+# Custom comment;;;;
 Asset ID;Starts dd/mm/YYYY HH:MM;Ends dd/mm/YYYY HH:MM;Time zone;Power MW
-Sunnorte;25/12/2026 0:00;25/12/2026 1:00;America/Bogota;0
-Sunnorte;25/12/2026 1:00;25/12/2026 2:00;America/Bogota;0
-Sunnorte;25/12/2026 2:00;25/12/2026 3:00;America/Bogota;0
-Sunnorte;25/12/2026 3:00;25/12/2026 4:00;America/Bogota;0
-Sunnorte;25/12/2026 4:00;25/12/2026 5:00;America/Bogota;0
-Sunnorte;25/12/2026 5:00;25/12/2026 6:00;America/Bogota;0
-Sunnorte;25/12/2026 6:00;25/12/2026 7:00;America/Bogota;0.43
-Sunnorte;25/12/2026 7:00;25/12/2026 8:00;America/Bogota;3.08
-Sunnorte;25/12/2026 8:00;25/12/2026 9:00;America/Bogota;6.5
-Sunnorte;25/12/2026 9:00;25/12/2026 10:00;America/Bogota;18.68
-Sunnorte;25/12/2026 10:00;25/12/2026 11:00;America/Bogota;15.92
-Sunnorte;25/12/2026 11:00;25/12/2026 12:00;America/Bogota;26.31
-Sunnorte;25/12/2026 12:00;25/12/2026 13:00;America/Bogota;25.36
-Sunnorte;25/12/2026 13:00;25/12/2026 14:00;America/Bogota;16.74
-Sunnorte;25/12/2026 14:00;25/12/2026 15:00;America/Bogota;12.87
-Sunnorte;25/12/2026 15:00;25/12/2026 16:00;America/Bogota;10.62
-Sunnorte;25/12/2026 16:00;25/12/2026 17:00;America/Bogota;5.05
-Sunnorte;25/12/2026 17:00;25/12/2026 18:00;America/Bogota;0.68
-Sunnorte;25/12/2026 18:00;25/12/2026 19:00;America/Bogota;0
-Sunnorte;25/12/2026 19:00;25/12/2026 20:00;America/Bogota;0
-Sunnorte;25/12/2026 20:00;25/12/2026 21:00;America/Bogota;0
-Sunnorte;25/12/2026 21:00;25/12/2026 22:00;America/Bogota;0
-Sunnorte;25/12/2026 22:00;25/12/2026 23:00;America/Bogota;0
-Sunnorte;25/12/2026 23:00;26/12/2026 0:00;America/Bogota;0
 Sunnorte;26/12/2026 0:00;26/12/2026 1:00;America/Bogota;0
 Sunnorte;26/12/2026 1:00;26/12/2026 2:00;America/Bogota;0
 Sunnorte;26/12/2026 2:00;26/12/2026 3:00;America/Bogota;0
@@ -44,3 +19,9 @@ Sunnorte;26/12/2026 15:00;26/12/2026 16:00;America/Bogota;14.61
 Sunnorte;26/12/2026 16:00;26/12/2026 17:00;America/Bogota;8.71
 Sunnorte;26/12/2026 17:00;26/12/2026 18:00;America/Bogota;0.79
 Sunnorte;26/12/2026 18:00;26/12/2026 19:00;America/Bogota;0
+Sunnorte;26/12/2026 19:00;26/12/2026 20:00;America/Bogota;0
+Sunnorte;26/12/2026 20:00;26/12/2026 21:00;America/Bogota;0
+Sunnorte;26/12/2026 21:00;26/12/2026 22:00;America/Bogota;0
+Sunnorte;26/12/2026 22:00;26/12/2026 23:00;America/Bogota;0
+Sunnorte;26/12/2026 23:00;27/12/2026 0:00;America/Bogota;0
+Sunnorte;27/12/2026 0:00;27/12/2026 1:00;America/Bogota;0
