@@ -1,4 +1,5 @@
-# Custom comment;;;;
+## Custom comment;;;;
+
 Asset ID;Starts dd/mm/YYYY HH:MM;Ends dd/mm/YYYY HH:MM;Time zone;Power MW
 Sunnorte;01/01/2027 0:00;01/01/2027 1:00;America/Bogota;0
 Sunnorte;01/01/2027 1:00;01/01/2027 2:00;America/Bogota;0
@@ -26,3 +27,13 @@ Sunnorte;01/01/2027 22:00;01/01/2027 23:00;America/Bogota;0
 Sunnorte;01/01/2027 23:00;02/01/2027 0:00;America/Bogota;0
 Sunnorte;02/01/2027 0:00;02/01/2027 1:00;America/Bogota;0
 Sunnorte;02/01/2027 1:00;02/01/2027 2:00;America/Bogota;0
+Sunnorte;02/01/2027 2:00;02/01/2027 3:00;America/Bogota;0
+Sunnorte;02/01/2027 3:00;02/01/2027 4:00;America/Bogota;0
+Sunnorte;02/01/2027 4:00;02/01/2027 5:00;America/Bogota;0
+Sunnorte;02/01/2027 5:00;02/01/2027 6:00;America/Bogota;0
+Sunnorte;02/01/2027 6:00;02/01/2027 7:00;America/Bogota;0.54
+Sunnorte;02/01/2027 7:00;02/01/2027 8:00;America/Bogota;3.2
+Sunnorte;02/01/2027 8:00;02/01/2027 9:00;America/Bogota;9.98
+Sunnorte;02/01/2027 9:00;02/01/2027 10:00;America/Bogota;12.36
+Sunnorte;02/01/2027 10:00;02/01/2027 11:00;America/Bogota;17.25
+Sunnorte;02/01/2027 11:00;02/01/2027 12:00;America/Bogota;19.2
